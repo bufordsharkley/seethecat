@@ -1,5 +1,5 @@
 freeze:
-	    env/bin/python freeze.py
+	    uv run python freeze.py
 
 server: freeze
-	    python -m http.server
+	    uv run python -m http.server
